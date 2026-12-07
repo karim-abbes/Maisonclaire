@@ -1,0 +1,13 @@
+# Accès ouvert à tous les robots (moteurs de recherche et moteurs de réponse IA).
+# Pour refuser l'entraînement des modèles sans perdre la visibilité en recherche, décommenter :
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /
+# User-agent: Google-Extended
+# Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://maisonclaire-debarras.fr/sitemap.xml
